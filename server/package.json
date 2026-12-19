@@ -11,10 +11,10 @@
     "start:node": "node dist/node.mjs"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.7",
+    "@hono/node-server": "^2.1.13",
     "aws4fetch": "^1.0.20",
     "fast-xml-parser": "^5.12.0",
-    "hono": "^4.13.18"
+    "hono": "^4.13.27"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261110.1",
